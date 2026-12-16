@@ -29,6 +29,7 @@ result2 = greeting("Justin")
 print("result2", result2)
 
 print("==== Keyword vs Default arguments =====")
+
 # DEFINE
 
 
@@ -43,3 +44,18 @@ print("result3:", result3)
 
 result3 = give_greet(name="John")
 print("result3:", result3)
+
+
+print("==== Scope =====")
+b = 100  # 3
+
+# DEFINE
+
+
+def calculate(a):  # 2
+    c = a * b  # 1
+    print(f"the c value: {c}")
+
+
+# CALL
+calculate(5)
